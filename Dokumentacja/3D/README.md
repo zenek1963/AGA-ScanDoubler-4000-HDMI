@@ -11,9 +11,11 @@
 KiCad 10, Python 3, Pillow, standardowa biblioteka modeli 3D KiCada / standard KiCad 3D models. Uruchom w katalogu głównym projektu / Run from the repository root.
 
 ```sh
-python3 Mechanika/Zrodla/render_3d.py KiCad/RetroZen_A4000D_HDMI_E04.kicad_pcb
+python3 Mechanika/Zrodla/render_3d.py KiCad/RetroZen_A4000D_HDMI_E05.kicad_pcb
 ```
 
 **PL.** Przy kolejnym wydaniu podaj plik PCB właściwej rewizji. Skrypt zapisuje oba widoki w tym katalogu z nazwą płytki. Jeśli modele są poza domyślną ścieżką, podaj katalog zawierający foldery `.3dshapes` przez `--models`. W opisie wydania podlinkuj oba PNG.
 
 **EN.** Supply the actual release PCB when rendering a later revision. Both files are written here with that board's name. For a non-default model installation, pass the directory containing the `.3dshapes` folders using `--models`. Link both images in the release notes.
+
+Model U1 ma 144 wyprowadzenia i pole masy 5 × 5 mm według rysunku Altery 04R-00476. / U1 is a nominal package model using the Altera 04R-00476 outline, with 144 leads and a 5 × 5 mm exposed pad. [Źródło CAD / CAD source](../../Mechanika/Zrodla/max10_e144.py)

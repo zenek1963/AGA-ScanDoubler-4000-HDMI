@@ -1,0 +1,80 @@
+# RetroZen AGA ScanDoubler 4000 HDMI | E05 | interface constraints
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M08SAE144C8G
+
+set_location_assignment PIN_43 -to {sdram_dq[0]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[0]}
+set_location_assignment PIN_45 -to {sdram_dq[1]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[1]}
+set_location_assignment PIN_46 -to {sdram_dq[2]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[2]}
+set_location_assignment PIN_50 -to {sdram_dq[3]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[3]}
+set_location_assignment PIN_54 -to {sdram_dq[4]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[4]}
+set_location_assignment PIN_56 -to {sdram_dq[5]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[5]}
+set_location_assignment PIN_57 -to {sdram_dq[6]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[6]}
+set_location_assignment PIN_59 -to {sdram_dq[7]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[7]}
+set_location_assignment PIN_60 -to {sdram_dqm[0]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dqm[0]}
+set_location_assignment PIN_62 -to {sdram_we_n}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_we_n}
+set_location_assignment PIN_65 -to {sdram_cas_n}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_cas_n}
+set_location_assignment PIN_66 -to {sdram_ras_n}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_ras_n}
+set_location_assignment PIN_99 -to {sdram_cs_n}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_cs_n}
+set_location_assignment PIN_92 -to {sdram_ba[0]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_ba[0]}
+set_location_assignment PIN_69 -to {sdram_ba[1]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_ba[1]}
+set_location_assignment PIN_86 -to {sdram_a[10]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[10]}
+set_location_assignment PIN_85 -to {sdram_a[0]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[0]}
+set_location_assignment PIN_84 -to {sdram_a[1]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[1]}
+set_location_assignment PIN_79 -to {sdram_a[2]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[2]}
+set_location_assignment PIN_78 -to {sdram_a[3]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[3]}
+set_location_assignment PIN_74 -to {sdram_a[4]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[4]}
+set_location_assignment PIN_75 -to {sdram_a[5]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[5]}
+set_location_assignment PIN_76 -to {sdram_a[6]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[6]}
+set_location_assignment PIN_77 -to {sdram_a[7]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[7]}
+set_location_assignment PIN_81 -to {sdram_a[8]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[8]}
+set_location_assignment PIN_101 -to {sdram_a[9]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[9]}
+set_location_assignment PIN_87 -to {sdram_a[11]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_a[11]}
+set_location_assignment PIN_93 -to {sdram_cke}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_cke}
+set_location_assignment PIN_33 -to {sdram_clk}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_clk}
+set_location_assignment PIN_64 -to {sdram_dqm[1]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dqm[1]}
+set_location_assignment PIN_58 -to {sdram_dq[8]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[8]}
+set_location_assignment PIN_55 -to {sdram_dq[9]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[9]}
+set_location_assignment PIN_52 -to {sdram_dq[10]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[10]}
+set_location_assignment PIN_47 -to {sdram_dq[11]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[11]}
+set_location_assignment PIN_44 -to {sdram_dq[12]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[12]}
+set_location_assignment PIN_41 -to {sdram_dq[13]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[13]}
+set_location_assignment PIN_39 -to {sdram_dq[14]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[14]}
+set_location_assignment PIN_38 -to {sdram_dq[15]}
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to {sdram_dq[15]}

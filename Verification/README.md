@@ -1,9 +1,9 @@
-# Weryfikacja E04 / E04 verification
+# Weryfikacja E05 / E05 verification
 
 Odtworzenie kontroli wymaga KiCada 10 z bibliotekami standardowymi oraz Pythona z modułem pcbnew. Uruchom z tego katalogu:
 
 ```sh
-/usr/bin/python3 check_e04.py
+/usr/bin/python3 check_e05.py
 ```
 
 Skrypt porównuje schemat i PCB ze sprawdzoną tabelą wszystkich 54 pinów U2. Sprawdza też siedem kondensatorów, lokalne przelotki zasilania i wypełnienia pól na L2/L3.
@@ -17,3 +17,7 @@ Geometry checks cover the nets assigned in the current PCB. The ERC count descri
 - TI TFP410, pin functions and interface description. https://www.ti.com/lit/ds/symlink/tfp410.pdf
 - Commodore A4000 Hardware Developer Notes rev. 1.11, printed pages 103–104. https://amiga.net.au/files/Tech_Amiga/Commodore_A4000-A3000_Hardware_Developer_Notes_v1.11_ocr.pdf#page=116
 - ISSI IS42S16400N SDR SDRAM. https://www.issi.com/WW/pdf/42-45S16400N.pdf
+
+E05 porównuje także wszystkie nazwane sieci schematu i PCB, 38 przypisań QSF i obie strony R1. Raport podaje sumę długości ścieżek i liczbę przelotek każdego sygnału SDRAM. Długość zegara obejmuje oba odcinki miedzi przy R1.
+
+E05 also checks every named net against the schematic and the 38 SDRAM pin assignments against the QSF. Routed lengths omit vertical via barrels and the resistor body. Individual signal lengths are in [geometry_E05.json](geometry_E05.json).

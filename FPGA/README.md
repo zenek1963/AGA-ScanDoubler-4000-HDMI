@@ -22,3 +22,9 @@ Oczekiwany wynik / Expected result:
 ```text
 PASS field page ownership, RGB888 packing and 414720 two-pixel groups
 ```
+
+## E05 · Quartus
+
+Plik [sdram_e05.qsf](sdram_e05.qsf) przypisuje 38 portów pamięci do U1. Włącz go do projektu kontrolera. Nazwy portów i piny U2 są w [tabeli CSV](../Elektronika/SDRAM_MAX10_E05.csv). Zegary i opóźnienia SDC trzeba określić dla rzeczywistego kontrolera, PLL i modelu I/O.
+
+The QSF fragment covers the SDRAM interface for 10M08SAE144C8G. Source it from the controller project. Clock, I/O delay constraints and fitted timing reports require the implemented controller and its PLL configuration.

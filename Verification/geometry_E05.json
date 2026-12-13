@@ -1,0 +1,183 @@
+{
+  "TMDS_copper_lengths": {
+    "D2": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "D1": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "D0": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "CLK": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    }
+  },
+  "TMDS_signal_vias": 0,
+  "ground_pads": 106,
+  "U2_pins_verified": 54,
+  "U2_bypass_capacitors": 7,
+  "SDRAM_routed": {
+    "SDR_DQ0": {
+      "copper_mm": 33.205,
+      "vias": 0
+    },
+    "SDR_DQ1": {
+      "copper_mm": 31.23,
+      "vias": 2
+    },
+    "SDR_DQ2": {
+      "copper_mm": 38.749,
+      "vias": 4
+    },
+    "SDR_DQ3": {
+      "copper_mm": 30.889,
+      "vias": 2
+    },
+    "SDR_DQ4": {
+      "copper_mm": 31.595,
+      "vias": 2
+    },
+    "SDR_DQ5": {
+      "copper_mm": 31.423,
+      "vias": 2
+    },
+    "SDR_DQ6": {
+      "copper_mm": 31.014,
+      "vias": 2
+    },
+    "SDR_DQ7": {
+      "copper_mm": 31.291,
+      "vias": 2
+    },
+    "SDR_DQML": {
+      "copper_mm": 30.618,
+      "vias": 2
+    },
+    "SDR_WE_N": {
+      "copper_mm": 30.58,
+      "vias": 2
+    },
+    "SDR_CAS_N": {
+      "copper_mm": 32.405,
+      "vias": 2
+    },
+    "SDR_RAS_N": {
+      "copper_mm": 38.396,
+      "vias": 4
+    },
+    "SDR_CS_N": {
+      "copper_mm": 48.433,
+      "vias": 4
+    },
+    "SDR_BA0": {
+      "copper_mm": 51.492,
+      "vias": 4
+    },
+    "SDR_BA1": {
+      "copper_mm": 34.359,
+      "vias": 4
+    },
+    "SDR_A10": {
+      "copper_mm": 51.664,
+      "vias": 0
+    },
+    "SDR_A0": {
+      "copper_mm": 44.538,
+      "vias": 2
+    },
+    "SDR_A1": {
+      "copper_mm": 41.729,
+      "vias": 2
+    },
+    "SDR_A2": {
+      "copper_mm": 37.785,
+      "vias": 2
+    },
+    "SDR_A3": {
+      "copper_mm": 36.437,
+      "vias": 2
+    },
+    "SDR_A4": {
+      "copper_mm": 22.519,
+      "vias": 0
+    },
+    "SDR_A5": {
+      "copper_mm": 23.533,
+      "vias": 2
+    },
+    "SDR_A6": {
+      "copper_mm": 27.218,
+      "vias": 4
+    },
+    "SDR_A7": {
+      "copper_mm": 25.643,
+      "vias": 2
+    },
+    "SDR_A8": {
+      "copper_mm": 30.786,
+      "vias": 2
+    },
+    "SDR_A9": {
+      "copper_mm": 37.965,
+      "vias": 2
+    },
+    "SDR_A11": {
+      "copper_mm": 40.016,
+      "vias": 2
+    },
+    "SDR_CKE": {
+      "copper_mm": 41.463,
+      "vias": 2
+    },
+    "SDR_CLK": {
+      "copper_mm": 26.871,
+      "vias": 4
+    },
+    "SDR_DQMH": {
+      "copper_mm": 19.306,
+      "vias": 0
+    },
+    "SDR_DQ8": {
+      "copper_mm": 19.128,
+      "vias": 2
+    },
+    "SDR_DQ9": {
+      "copper_mm": 19.099,
+      "vias": 0
+    },
+    "SDR_DQ10": {
+      "copper_mm": 18.809,
+      "vias": 2
+    },
+    "SDR_DQ11": {
+      "copper_mm": 18.437,
+      "vias": 0
+    },
+    "SDR_DQ12": {
+      "copper_mm": 18.444,
+      "vias": 4
+    },
+    "SDR_DQ13": {
+      "copper_mm": 28.136,
+      "vias": 4
+    },
+    "SDR_DQ14": {
+      "copper_mm": 18.924,
+      "vias": 2
+    },
+    "SDR_DQ15": {
+      "copper_mm": 18.561,
+      "vias": 2
+    }
+  },
+  "U1_supply_pins": 28,
+  "physical_named_nets": 59,
+  "J1_to_main_edge_mm": 32.0,
+  "DRC_violations": 0,
+  "assigned_pads_unconnected": 0
+}

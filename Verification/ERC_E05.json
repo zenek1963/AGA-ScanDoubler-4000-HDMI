@@ -1,0 +1,3292 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T11:09:09",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/726c3099-d1cb-5bc2-a6ea-dd58ffde75f4",
+            "violations": [
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 56 [IDCK-, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 40.64
+                            },
+                            "uuid": "f889f3c1-9ea0-59d7-bae5-3c5c2c4356b2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 56 [IDCK-, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 40.64
+                            },
+                            "uuid": "f889f3c1-9ea0-59d7-bae5-3c5c2c4356b2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 57 [IDCK+, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 43.18
+                            },
+                            "uuid": "19baf5b5-78b0-57a4-9c31-23d9e183e52e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 57 [IDCK+, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 43.18
+                            },
+                            "uuid": "19baf5b5-78b0-57a4-9c31-23d9e183e52e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 63 [DATA0, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 48.26
+                            },
+                            "uuid": "353a6799-582b-58cc-84eb-f663989e0de5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 63 [DATA0, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 48.26
+                            },
+                            "uuid": "353a6799-582b-58cc-84eb-f663989e0de5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 62 [DATA1, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 50.8
+                            },
+                            "uuid": "63a95bed-cc2d-5a66-9b2d-1cf41e68da09"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 62 [DATA1, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 50.8
+                            },
+                            "uuid": "63a95bed-cc2d-5a66-9b2d-1cf41e68da09"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 61 [DATA2, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 53.34
+                            },
+                            "uuid": "f485bbeb-448f-56bd-820d-c3c46b937359"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 61 [DATA2, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 53.34
+                            },
+                            "uuid": "f485bbeb-448f-56bd-820d-c3c46b937359"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 60 [DATA3, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 55.88
+                            },
+                            "uuid": "39c19dc8-f10a-5835-b023-12efd02197f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 60 [DATA3, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 55.88
+                            },
+                            "uuid": "39c19dc8-f10a-5835-b023-12efd02197f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 59 [DATA4, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 58.42
+                            },
+                            "uuid": "9ccee85e-7752-56c0-92a0-ad9de4a76bbe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 59 [DATA4, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 58.42
+                            },
+                            "uuid": "9ccee85e-7752-56c0-92a0-ad9de4a76bbe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 58 [DATA5, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 60.96
+                            },
+                            "uuid": "c1074ea7-7f79-5d10-bbf8-ce9a04342421"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 58 [DATA5, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 60.96
+                            },
+                            "uuid": "c1074ea7-7f79-5d10-bbf8-ce9a04342421"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 55 [DATA6, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 63.5
+                            },
+                            "uuid": "3c1a81b4-3f2f-5326-b408-650ba3b9c615"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 55 [DATA6, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 63.5
+                            },
+                            "uuid": "3c1a81b4-3f2f-5326-b408-650ba3b9c615"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 54 [DATA7, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 66.04
+                            },
+                            "uuid": "1acdec54-ed71-5f83-8bbf-eef6028aac87"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 54 [DATA7, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 66.04
+                            },
+                            "uuid": "1acdec54-ed71-5f83-8bbf-eef6028aac87"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 53 [DATA8, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 68.58
+                            },
+                            "uuid": "3783f65a-146e-5949-8d63-4f86c4bc888a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 53 [DATA8, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 68.58
+                            },
+                            "uuid": "3783f65a-146e-5949-8d63-4f86c4bc888a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 52 [DATA9, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 71.12
+                            },
+                            "uuid": "f2c12c61-1e94-5f70-a069-4e6cbf77d0d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 52 [DATA9, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 71.12
+                            },
+                            "uuid": "f2c12c61-1e94-5f70-a069-4e6cbf77d0d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 51 [DATA10, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 73.66
+                            },
+                            "uuid": "e6962587-8c6f-5cd5-894c-73a9e180dfc3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 51 [DATA10, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 73.66
+                            },
+                            "uuid": "e6962587-8c6f-5cd5-894c-73a9e180dfc3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 50 [DATA11, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 76.2
+                            },
+                            "uuid": "5bc75d7c-7f03-569e-b252-04767166e1a7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 50 [DATA11, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 76.2
+                            },
+                            "uuid": "5bc75d7c-7f03-569e-b252-04767166e1a7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 47 [DATA12, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 78.74
+                            },
+                            "uuid": "efdc899c-a05e-579f-8c11-7fe1170b338a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 47 [DATA12, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 78.74
+                            },
+                            "uuid": "efdc899c-a05e-579f-8c11-7fe1170b338a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 46 [DATA13, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 81.28
+                            },
+                            "uuid": "8a3b24c1-4209-52ba-8690-b911e77c3030"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 46 [DATA13, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 81.28
+                            },
+                            "uuid": "8a3b24c1-4209-52ba-8690-b911e77c3030"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 45 [DATA14, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 83.82
+                            },
+                            "uuid": "8cbc4631-6198-587a-98e9-c69428750a10"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 45 [DATA14, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 83.82
+                            },
+                            "uuid": "8cbc4631-6198-587a-98e9-c69428750a10"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 44 [DATA15, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 86.36
+                            },
+                            "uuid": "f006a3fc-37ff-5a35-b2f9-a5c7f6c2f8f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 44 [DATA15, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 86.36
+                            },
+                            "uuid": "f006a3fc-37ff-5a35-b2f9-a5c7f6c2f8f8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 43 [DATA16, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 88.9
+                            },
+                            "uuid": "1ba741f5-0867-5a81-a2b6-97456ab3f419"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 43 [DATA16, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 88.9
+                            },
+                            "uuid": "1ba741f5-0867-5a81-a2b6-97456ab3f419"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 42 [DATA17, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 91.44
+                            },
+                            "uuid": "bf37add4-acba-52b0-8a14-9cd8fb6520c3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 42 [DATA17, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 91.44
+                            },
+                            "uuid": "bf37add4-acba-52b0-8a14-9cd8fb6520c3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 41 [DATA18, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 93.98
+                            },
+                            "uuid": "beeecd6a-720b-593b-9bad-bc810f8bbfec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 41 [DATA18, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 93.98
+                            },
+                            "uuid": "beeecd6a-720b-593b-9bad-bc810f8bbfec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 40 [DATA19, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 96.52
+                            },
+                            "uuid": "4d8fbdca-f2a0-5583-b1f7-c1ab0b9903d1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 40 [DATA19, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 96.52
+                            },
+                            "uuid": "4d8fbdca-f2a0-5583-b1f7-c1ab0b9903d1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 39 [DATA20, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 99.06
+                            },
+                            "uuid": "3fda4915-5d7a-54e0-91ef-e14431b02dfe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 39 [DATA20, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 99.06
+                            },
+                            "uuid": "3fda4915-5d7a-54e0-91ef-e14431b02dfe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 38 [DATA21, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 101.6
+                            },
+                            "uuid": "336c980b-203a-58ce-a036-099e16b7a054"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 38 [DATA21, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 101.6
+                            },
+                            "uuid": "336c980b-203a-58ce-a036-099e16b7a054"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 37 [DATA22, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 104.14
+                            },
+                            "uuid": "83750ae0-e495-529c-933e-60a08ddade8c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 37 [DATA22, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 104.14
+                            },
+                            "uuid": "83750ae0-e495-529c-933e-60a08ddade8c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 36 [DATA23, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 106.68
+                            },
+                            "uuid": "43dabb35-ab5f-56ef-812f-05dbe3c73da2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 36 [DATA23, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 106.68
+                            },
+                            "uuid": "43dabb35-ab5f-56ef-812f-05dbe3c73da2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 2 [DE, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 111.76
+                            },
+                            "uuid": "0a8c8c54-7bae-5919-86cc-c7bf30dca6eb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 2 [DE, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 111.76
+                            },
+                            "uuid": "0a8c8c54-7bae-5919-86cc-c7bf30dca6eb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 5 [VSYNC, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 114.3
+                            },
+                            "uuid": "0f6a876a-36ff-5cfd-afa3-fd84b518d3e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 5 [VSYNC, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 114.3
+                            },
+                            "uuid": "0f6a876a-36ff-5cfd-afa3-fd84b518d3e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 4 [HSYNC, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 116.84
+                            },
+                            "uuid": "01375834-0e00-5e5b-be0b-688bcdbd8527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 4 [HSYNC, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 116.84
+                            },
+                            "uuid": "01375834-0e00-5e5b-be0b-688bcdbd8527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 9 [EDGE/HTPLG, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 121.92
+                            },
+                            "uuid": "9e2cf3dc-319c-54d1-a801-28d130136368"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 9 [EDGE/HTPLG, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 121.92
+                            },
+                            "uuid": "9e2cf3dc-319c-54d1-a801-28d130136368"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 35 [DKEN, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 124.46
+                            },
+                            "uuid": "5c7c6a4f-68d0-583f-bbe4-25eb0abd0ddc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 35 [DKEN, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 124.46
+                            },
+                            "uuid": "5c7c6a4f-68d0-583f-bbe4-25eb0abd0ddc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 11 [MSEN/PO1, Output, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 129.54
+                            },
+                            "uuid": "58dfb6c0-d9fe-5bec-afb5-fecd680bd2ae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 10 [~PD, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 132.08
+                            },
+                            "uuid": "d759df19-feb9-585c-96ec-86cfc6e6556a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 10 [~PD, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 132.08
+                            },
+                            "uuid": "d759df19-feb9-585c-96ec-86cfc6e6556a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 13 [ISEL/~RST, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 134.62
+                            },
+                            "uuid": "c789de53-8153-5293-8512-56f5849fff9f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 13 [ISEL/~RST, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 134.62
+                            },
+                            "uuid": "c789de53-8153-5293-8512-56f5849fff9f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 8 [CTL1/A1/DK1, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 137.16
+                            },
+                            "uuid": "4fd963f0-f728-51c7-b627-cc98b0e7cd39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 8 [CTL1/A1/DK1, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 137.16
+                            },
+                            "uuid": "4fd963f0-f728-51c7-b627-cc98b0e7cd39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 7 [CTL2/A2/DK2, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 139.7
+                            },
+                            "uuid": "c87eeb9f-0c90-5ee4-8b2b-5a6409208d1e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 7 [CTL2/A2/DK2, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 139.7
+                            },
+                            "uuid": "c87eeb9f-0c90-5ee4-8b2b-5a6409208d1e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 6 [CTL3/A3/DK3, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 142.24
+                            },
+                            "uuid": "a5ebd58d-abb1-5507-8188-229858c4173e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 6 [CTL3/A3/DK3, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 142.24
+                            },
+                            "uuid": "a5ebd58d-abb1-5507-8188-229858c4173e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 15 [BSEL/SCL, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 147.32
+                            },
+                            "uuid": "b93171a6-6455-59ad-967f-47c1463d53d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 15 [BSEL/SCL, Input, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 147.32
+                            },
+                            "uuid": "b93171a6-6455-59ad-967f-47c1463d53d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 14 [DSEL/SDA, Bidirectional, Line]",
+                            "pos": {
+                                "x": 50.8,
+                                "y": 149.86
+                            },
+                            "uuid": "d5b8f10a-a088-5101-9dc8-fde862a2cfb6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 3 [VREF, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 40.64
+                            },
+                            "uuid": "df813b2f-d9a5-5a30-a1be-ff55eaf7b47d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 3 [VREF, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 40.64
+                            },
+                            "uuid": "df813b2f-d9a5-5a30-a1be-ff55eaf7b47d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 19 [TFADJ, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 45.72
+                            },
+                            "uuid": "1cf12fb2-8ba3-5f7b-ae05-91bfdf38b2d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 19 [TFADJ, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 45.72
+                            },
+                            "uuid": "1cf12fb2-8ba3-5f7b-ae05-91bfdf38b2d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 34 [RESERVED, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 129.54
+                            },
+                            "uuid": "bc003a73-7a34-55be-a0e4-99a194670f2b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 34 [RESERVED, Input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 129.54
+                            },
+                            "uuid": "bc003a73-7a34-55be-a0e4-99a194670f2b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 6 [ADC1IN1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 278.13
+                            },
+                            "uuid": "f4d69db4-d2fe-5f0c-85a7-ca25f37d5260"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 7 [ADC1IN2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 280.67
+                            },
+                            "uuid": "e2760486-75bb-59a7-8855-0d2e110014ab"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 8 [ADC1IN3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 283.21
+                            },
+                            "uuid": "80dc7666-4720-5daa-a534-0a4bde326992"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 10 [ADC1IN4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 288.29
+                            },
+                            "uuid": "7379564f-3d93-55e8-8eab-ea0ddabab3fe"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 11 [ADC1IN5, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 290.83
+                            },
+                            "uuid": "fab2d34b-1fed-54cf-a128-5a556a7e86e0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 12 [ADC1IN6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 293.37
+                            },
+                            "uuid": "3e0f1eac-f5f9-5c12-b108-93ab354ed321"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 13 [ADC1IN7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 295.91
+                            },
+                            "uuid": "5d8c6996-8a59-59fd-ba10-d481fdea1b37"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 14 [ADC1IN8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 298.45
+                            },
+                            "uuid": "fcd31445-549e-58e1-89a7-aca89c61e373"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 16 [TMS, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 303.53
+                            },
+                            "uuid": "e9559af2-ac0c-50bc-9700-31a2d224f63a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 17 [VREFB1N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 306.07
+                            },
+                            "uuid": "0b2ba888-ab4d-528c-926a-c37b08363bc3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 18 [TCK, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 308.61
+                            },
+                            "uuid": "e9793bcc-2b6f-5942-ba71-b0ca20688b4a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 19 [TDI, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 311.15
+                            },
+                            "uuid": "b4d0d455-d602-5285-8d64-f1325b17be00"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 20 [TDO, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 313.69
+                            },
+                            "uuid": "0e8cc139-94e4-564d-a15c-8daae2be5ef6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 21 [IO_1B, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 316.23
+                            },
+                            "uuid": "745024b1-4f9b-5fdb-a4c1-423ebd66f972"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 22 [IO_1B, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 318.77
+                            },
+                            "uuid": "35a40a1c-8cc7-5f54-92f5-d6300d53f9da"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [IO_1B, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 323.85
+                            },
+                            "uuid": "fb7a23e8-94b3-53fe-ace4-4015e2afadd1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 25 [IO_1B, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 326.39
+                            },
+                            "uuid": "cb452f54-0601-5703-a0e0-dedc2a029e8b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 26 [CLK0n, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 328.93
+                            },
+                            "uuid": "5f0ea0a6-54c0-577d-8c60-577667d6e1e3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 27 [CLK0p, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 331.47
+                            },
+                            "uuid": "05292903-59f1-50d3-b4dc-2e7995f5429e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 28 [CLK1n, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 334.01
+                            },
+                            "uuid": "f6e1718e-c88b-5341-8994-e3e839f2eb39"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 29 [CLK1p, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 336.55
+                            },
+                            "uuid": "e2049e19-ad8b-5522-84ba-cf4075392fa0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 30 [VREFB2N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 339.09
+                            },
+                            "uuid": "443dcd6c-8ab7-598b-955f-b8cbe6384a64"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 32 [PLL_L_CLKOUTn, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 344.17
+                            },
+                            "uuid": "6ba175f3-f8a0-522c-a1cd-4b7bfd5f8648"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 48 [VREFB3N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 384.81
+                            },
+                            "uuid": "e19f80cc-a7ad-5ebf-ae4b-a67ece6f1bec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 61 [VREFB4N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 417.83
+                            },
+                            "uuid": "2d353bed-03eb-5d37-84f8-4c6a6231c5b7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 70 [IO_4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 101.6,
+                                "y": 440.69
+                            },
+                            "uuid": "802a79ce-14c5-5eee-91dd-26acbf989c17"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 141 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 275.59
+                            },
+                            "uuid": "e038857b-c004-5cb8-93ea-9e5a8afeeba4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 140 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 278.13
+                            },
+                            "uuid": "5c6d3166-8a1b-5ba4-8e84-28f6346e157c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 135 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 290.83
+                            },
+                            "uuid": "f223d417-068f-58c6-83ca-156b085cbb06"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 134 [CRC_ERROR, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 293.37
+                            },
+                            "uuid": "9801a763-4826-5eae-84b8-ec69f70d74ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 132 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 298.45
+                            },
+                            "uuid": "5772a798-e924-5bd0-9d1f-f98bb21fa372"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 131 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 300.99
+                            },
+                            "uuid": "3e41f591-2d40-5889-8871-dbbd971f568a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 130 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 303.53
+                            },
+                            "uuid": "a08c4053-36b9-50dd-b5bf-74dbf39389f3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 127 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 311.15
+                            },
+                            "uuid": "06529b0b-61c6-51fb-8843-ec4ea09c88f9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 124 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 318.77
+                            },
+                            "uuid": "b34dbcc1-2fff-5cec-820f-e5fc85cff3b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 123 [VREFB8N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 321.31
+                            },
+                            "uuid": "b462e78d-607d-578a-80d7-80271aa33dde"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 122 [DEV_OE, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 323.85
+                            },
+                            "uuid": "1fb49b88-ca22-57e4-a4cd-8532d48d4d5a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 121 [DEV_CLRn, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 326.39
+                            },
+                            "uuid": "fa997b7f-8e44-5988-b699-949c1d143cf1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 120 [IO_8, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 328.93
+                            },
+                            "uuid": "5796a8b5-4ea3-568c-87f0-9ba513996542"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 119 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 331.47
+                            },
+                            "uuid": "7684de1e-8152-5c5b-92f7-30a845864f55"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 118 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 334.01
+                            },
+                            "uuid": "32c795c4-0f00-5ae1-9e52-9f2539823eeb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 114 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 344.17
+                            },
+                            "uuid": "d2e1d665-9824-5a7c-a8fb-a2ef75663422"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 113 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 346.71
+                            },
+                            "uuid": "d1286a0f-6015-5d13-880c-1d346151201d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 112 [VREFB7N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 349.25
+                            },
+                            "uuid": "a12be916-5d4a-5f7b-9e1e-228f95f7dba3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 111 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 351.79
+                            },
+                            "uuid": "a392a82e-8216-5d8b-9fc5-14d8c8b71f3f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 110 [IO_7, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 354.33
+                            },
+                            "uuid": "04c96a68-6faa-554a-a1be-f90f9c9b0ef3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 106 [IO_6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 364.49
+                            },
+                            "uuid": "a553a578-3053-5f34-a515-25da2cc3b0fc"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 105 [IO_6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 367.03
+                            },
+                            "uuid": "c54088fb-551d-5dff-b0b9-d0785e56f869"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 102 [IO_6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 374.65
+                            },
+                            "uuid": "c021fe69-b7e7-56b7-b78a-78447aa03310"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 100 [IO_6, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 379.73
+                            },
+                            "uuid": "98791e41-a4a1-5af7-bd39-074b01c13032"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 98 [DPCLK2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 384.81
+                            },
+                            "uuid": "d3b1987a-af22-5260-8f9f-9cfe89ed0b79"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 97 [VREFB6N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 387.35
+                            },
+                            "uuid": "dbacb9fb-38ea-5c7b-80b2-c5203a2ade4b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 96 [DPCLK3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 389.89
+                            },
+                            "uuid": "a41bebc4-cb51-53cd-8ed2-330441af902d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 91 [CLK3n, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 402.59
+                            },
+                            "uuid": "92cce0ff-e0dc-5cd9-a493-64dee4a4bf41"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 90 [CLK3p, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 405.13
+                            },
+                            "uuid": "808f575a-2189-58ef-867a-016066e4be7b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 89 [CLK2n, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 407.67
+                            },
+                            "uuid": "bcad64d4-5bf0-593a-b2c8-5986e361ec02"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 88 [CLK2p, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 410.21
+                            },
+                            "uuid": "60163663-5e8a-544d-9c40-b35c5ba073c6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 80 [VREFB5N0, Bidirectional, Line]",
+                            "pos": {
+                                "x": 149.86,
+                                "y": 430.53
+                            },
+                            "uuid": "6541c407-f431-55b5-85c3-e9ce36e244b0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 13 [CEC, Bidirectional, Line]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 83.82
+                            },
+                            "uuid": "3aa26c78-1894-58c4-ad03-63de472c240c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 15 [SCL, Passive, Line]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 88.9
+                            },
+                            "uuid": "ec0f3b0f-9ae3-5665-9375-047fba87889e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 16 [SDA, Bidirectional, Line]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 91.44
+                            },
+                            "uuid": "fb3bdcf0-bcfe-55f4-978b-8146cff72d52"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 14 [UTILITY, Passive, Line]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 96.52
+                            },
+                            "uuid": "e1bcfccb-488e-557a-aa79-a7f2a3fd7d29"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 19 [HPD, Passive, Line]",
+                            "pos": {
+                                "x": 185.42,
+                                "y": 99.06
+                            },
+                            "uuid": "d416e207-1696-50df-ba8a-be304c8f8958"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 18 [+5V, Power input, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 53.34
+                            },
+                            "uuid": "b0a6f827-fce1-538f-9aad-b170def85018"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin 18 [+5V, Power input, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 53.34
+                            },
+                            "uuid": "b0a6f827-fce1-538f-9aad-b170def85018"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J3 Pin SH [SH, Passive, Line]",
+                            "pos": {
+                                "x": 203.2,
+                                "y": 109.22
+                            },
+                            "uuid": "50dbfd53-b660-5d17-b7ca-31310265fda7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 1 [R0, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 40.64
+                            },
+                            "uuid": "e40ba076-06c4-5695-8c19-94bde545f660"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 3 [LINE_L, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 43.18
+                            },
+                            "uuid": "8e860a55-ce7f-53df-86d9-5c2eb22ffb09"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 5 [C28D, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 45.72
+                            },
+                            "uuid": "17a0d8d5-3765-56f7-9351-ae523e5d27b4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 7 [ARED, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 48.26
+                            },
+                            "uuid": "48c01ae9-d8a1-5d23-9d5b-5a06a42b8c37"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 11 [AGREEN, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 53.34
+                            },
+                            "uuid": "2b734b98-0e44-529a-ae0a-a30ea6c7706b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 15 [ABLUE, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 58.42
+                            },
+                            "uuid": "60b3e158-5107-5fa1-852b-56eb2b74cc8a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 19 [C4_N, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 63.5
+                            },
+                            "uuid": "c37ff1dc-0418-58dd-832b-dd32c3d3d50f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 23 [B4, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 68.58
+                            },
+                            "uuid": "702222d8-fd40-53c7-bbd0-df2bfe3fa380"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 25 [B7, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 71.12
+                            },
+                            "uuid": "d682d567-d4c8-55ce-9099-37a62b0306fa"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 27 [G7, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 73.66
+                            },
+                            "uuid": "98047bf8-885a-5a6e-9e46-b016cdaf547d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 29 [R7, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 76.2
+                            },
+                            "uuid": "9202cfea-e345-5fb1-8511-3ff7654aa40c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 31 [-5V, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 78.74
+                            },
+                            "uuid": "e62fb0ad-f5a1-5624-aeba-ad2c7d8ecc66"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 33 [XCLK, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 81.28
+                            },
+                            "uuid": "fb5036ec-c7da-519c-906c-f0ead0072e17"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 3 [R5, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 128.27
+                            },
+                            "uuid": "4e3ffa35-78b1-559f-935d-e8739963daf4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 7 [G5, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 133.35
+                            },
+                            "uuid": "d157be54-222c-56bc-9547-da474bdee88c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 11 [B6, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 138.43
+                            },
+                            "uuid": "4bf36d7d-090a-5f00-8063-0d3589af91ae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 13 [SOG, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 140.97
+                            },
+                            "uuid": "3eb67a29-2aa0-5683-ab99-1dec1252f3eb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 15 [CDAC, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 143.51
+                            },
+                            "uuid": "3eb7b03f-c41d-5866-824f-bd96c7222306"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 17 [C3_N, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 146.05
+                            },
+                            "uuid": "d4448bb9-71f6-52f4-83e8-f9a64338fe26"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 19 [LPEN_N, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 148.59
+                            },
+                            "uuid": "8ca557ff-5a9b-5cbe-8443-397d9e8499a2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 21 [SEL, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 151.13
+                            },
+                            "uuid": "7aaea8be-5dbd-534c-b0cd-2bc6f1f032d8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 23 [PD0, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 153.67
+                            },
+                            "uuid": "8a0b10fd-fe4f-55b2-818e-c9de1caa017e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 25 [PD2, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 156.21
+                            },
+                            "uuid": "0332b0ef-a183-5a32-8a5b-763f4da2c744"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 27 [PD4, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 158.75
+                            },
+                            "uuid": "5168b538-e8df-55cb-8534-58a520df4f41"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 29 [PD6, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 161.29
+                            },
+                            "uuid": "e5b51b10-ca9a-5e34-bd8b-fcd75c5f6a25"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 31 [LED_N, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 163.83
+                            },
+                            "uuid": "d04cfb56-61c8-5cb4-9800-bb610cc8ab63"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 33 [RAW_L, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 166.37
+                            },
+                            "uuid": "f41ee6d7-438a-5371-bf5f-b84a3c1ad610"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 35 [RAW_R, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 168.91
+                            },
+                            "uuid": "2061b62a-6eb8-58ee-aa6b-87e0b2509111"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 37 [RES37, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 171.45
+                            },
+                            "uuid": "736a8349-71c9-58cd-8585-7fd8dded783a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 41 [RES41, Passive, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 176.53
+                            },
+                            "uuid": "af085bb7-e841-541a-877d-4753ae4adfb1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 45 [R2, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 181.61
+                            },
+                            "uuid": "0c009f28-2664-559c-a012-f3db39f5dd3e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 47 [G0, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 184.15
+                            },
+                            "uuid": "17244dc4-4ffd-5b89-b174-a45173120ee2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 49 [G2, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 186.69
+                            },
+                            "uuid": "f64041b0-bd74-5f22-87ba-8eb63fedde08"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 51 [B0, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 189.23
+                            },
+                            "uuid": "c53a8c21-fa29-59f0-a580-e7de929012c1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 53 [B2, Output, Line]",
+                            "pos": {
+                                "x": 302.26,
+                                "y": 191.77
+                            },
+                            "uuid": "dca598e0-fe1b-5fce-86a8-07cf183bd9d9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 2 [R1, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 40.64
+                            },
+                            "uuid": "2c7b4728-5b71-52f6-9a1e-4369abc8c66d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 4 [LINE_R, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 43.18
+                            },
+                            "uuid": "b50fc7d8-2f6a-5b28-9ac4-d994b91001c2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 10 [+12V, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 50.8
+                            },
+                            "uuid": "d1bb189f-f37d-5350-962f-02af87416e3d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 14 [CSYNC_N, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 55.88
+                            },
+                            "uuid": "64c231e2-deb0-5a0c-aa7d-9a964a12f41b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 16 [XCLKEN_N, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 58.42
+                            },
+                            "uuid": "7af26da4-1128-5174-aad3-36c307b33e74"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 18 [BURST, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 60.96
+                            },
+                            "uuid": "3cf7dec0-ef9e-5aec-b826-f3196a55e527"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 22 [HS_N, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 66.04
+                            },
+                            "uuid": "7baff5b1-9e30-59e4-b0af-661967c4f8d9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 26 [VS_N, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 71.12
+                            },
+                            "uuid": "9ca418e9-ed51-54f9-be0d-a198015063ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 28 [BLANK, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 73.66
+                            },
+                            "uuid": "dab314cd-a978-549a-bde0-ad8a9090c769"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 30 [PIXELSW_N, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 76.2
+                            },
+                            "uuid": "a5024295-2ccc-5281-b67f-a4798b8e3766"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 34 [C1_N, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 81.28
+                            },
+                            "uuid": "79e5b5ae-5871-5df0-a856-3c0ee969e3f4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 36 [PSTROBE, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 83.82
+                            },
+                            "uuid": "30a08faf-0b2a-56bc-9706-23f34fe8b5d6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 2 [R4, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 125.73
+                            },
+                            "uuid": "60a5fb38-d476-581b-9b29-0840d8769319"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 4 [R6, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 128.27
+                            },
+                            "uuid": "19773cd5-38d3-56c3-a69d-b3eb000b78e0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 6 [G4, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 130.81
+                            },
+                            "uuid": "1301ec3c-3856-501f-8b5b-52130eff23fb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 8 [G6, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 133.35
+                            },
+                            "uuid": "e24b2b03-28b3-5da5-bbe8-dea03a321cd0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 10 [B5, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 135.89
+                            },
+                            "uuid": "2d650849-88aa-5278-a7c7-b5ad59d90860"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 14 [TBASE, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 140.97
+                            },
+                            "uuid": "a2fd08ec-a3ab-531d-acf3-a496680c293f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 16 [POUT, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 143.51
+                            },
+                            "uuid": "11183d7c-7088-5167-980e-8a77a8d91e0f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 18 [BUSY, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 146.05
+                            },
+                            "uuid": "d2e1f472-c934-5542-b3a1-89d998cdc2c7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 20 [ACK_N, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 148.59
+                            },
+                            "uuid": "726b9527-005e-5d68-a5c5-f6eea0deed62"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 24 [PD1, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 153.67
+                            },
+                            "uuid": "2495a441-435a-55a4-9697-430cb7726a93"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 26 [PD3, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 156.21
+                            },
+                            "uuid": "073d1769-c101-5d25-b9bb-621d0f4c223d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 28 [PD5, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 158.75
+                            },
+                            "uuid": "c452947c-6c24-5cd0-9861-954d24eff9ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 30 [PD7, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 161.29
+                            },
+                            "uuid": "acba1a81-4345-521a-be12-3a8667fa83d3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 34 [AGND, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 166.37
+                            },
+                            "uuid": "6bbdb90e-7cae-5add-9fb4-9ed426255381"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 36 [AGND, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 168.91
+                            },
+                            "uuid": "a3e40ebb-96c0-59de-803b-c0b1b94b6657"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 38 [RES38, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 171.45
+                            },
+                            "uuid": "d2f958cf-84fe-5e20-8569-1d0d59701172"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 42 [RES42, Passive, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 176.53
+                            },
+                            "uuid": "0aeeaca6-ace3-512b-a903-199ad759ceb4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 46 [R3, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 181.61
+                            },
+                            "uuid": "58ac9f47-2a46-5bfe-85d1-a78923c1fedb"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 48 [G1, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 184.15
+                            },
+                            "uuid": "3fc75c20-e597-557c-9fb9-2eea6a621fbd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 50 [G3, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 186.69
+                            },
+                            "uuid": "3c0dee6a-b6a2-5a9b-956e-e794f0cefced"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 52 [B1, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 189.23
+                            },
+                            "uuid": "565e5730-584a-546d-9262-7b4f12cfb433"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 54 [B3, Output, Line]",
+                            "pos": {
+                                "x": 337.82,
+                                "y": 191.77
+                            },
+                            "uuid": "91ce9e34-e837-5707-8f0b-f26f4fc58f87"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                }
+            ]
+        }
+    ],
+    "source": "HDMI_TMDS.kicad_sch"
+}
