@@ -1,0 +1,6 @@
+# RTL block analysis for E05. Board I/O is defined in the future integration project.
+set_global_assignment -name FAMILY "MAX 10"
+set_global_assignment -name DEVICE 10M08SAE144C8G
+set_global_assignment -name TOP_LEVEL_ENTITY pal_weave_layout
+set_global_assignment -name SYSTEMVERILOG_FILE ../../pal_weave_layout.sv
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files

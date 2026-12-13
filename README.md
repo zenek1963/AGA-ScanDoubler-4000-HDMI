@@ -47,6 +47,6 @@ The four TMDS pairs run on the top layer above the L2 ground plane. All eight si
 - [Modele mechaniczne / Mechanical models](Mechanika) · [Podgląd złożenia / Assembly view](Dokumentacja/Zlozenie_M02.png)
 - [Zasilanie i pomiary / Power and bench checks](Elektronika/Zasilanie_E05.md) · [MAX 10 ↔ SDRAM (CSV)](Elektronika/SDRAM_MAX10_E05.csv) · [Quartus QSF](FPGA/sdram_e05.qsf)
 - [U2 · dobór pamięci / memory selection](Elektronika/SDRAM.md) · [Pinout CSV](Elektronika/U2_pinout.csv)
-- [Logika i symulacja / RTL and simulation](FPGA) · [Kontrole PCB / PCB checks](Verification)
+- [Instrukcja dla Quartusa / Quartus guide](FPGA/Quartus/README.md) · [Logika i symulacja / RTL and simulation](FPGA) · [Kontrole PCB / PCB checks](Verification)
 
 Projekt i dokumentację przygotowano dla RetroZen przy współpracy z AI. / Developed for RetroZen with AI assistance.

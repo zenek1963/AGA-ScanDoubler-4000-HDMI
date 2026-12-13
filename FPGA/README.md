@@ -1,5 +1,11 @@
 # Bufor pól PAL / PAL field buffers
 
+## Quartus · E05
+
+**PL.** Gotowe projekty do analizy obu bloków RTL, komendy symulacji i status wsadu dla MAX 10. [Instrukcja PL / EN](Quartus/README.md)
+
+**EN.** Open the two Quartus projects to analyze the RTL blocks. The guide covers simulation, the board pin map and the status of the programming image. [Guide PL / EN](Quartus/README.md)
+
 `field_pages.sv` zarządza dwiema stronami pamięci. Przyjmuje najpierw pole parzyste, potem nieparzyste. Ukończoną parę udostępnia na granicy wyświetlanej klatki. Przy pierwszym uruchomieniu wyjście należy wygasić do ustawienia `display_valid`. Pominięte lub przerwane pole nie zastępuje poprawnego obrazu.
 
 `pal_weave_layout.sv` rozmieszcza dwa piksele RGB888 w trzech kolejnych 16-bitowych słowach SDRAM. Pole parzyste zajmuje wiersze 0, 2, 4 itd. Pole nieparzyste zajmuje wiersze 1, 3, 5 itd. Przykładowe aktywne okno 720 × 576 potrzebuje 1 244 160 bajtów na klatkę. Dwie strony zajmują 2 488 320 bajtów. Sygnał `valid` kwalifikuje adres.
