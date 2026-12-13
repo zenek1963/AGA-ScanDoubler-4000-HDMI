@@ -1,0 +1,1 @@
+Verified 604 assigned PCB pads and 87 Quartus locations on a four-layer board.

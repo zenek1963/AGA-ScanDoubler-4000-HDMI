@@ -1,5 +1,15 @@
 # RetroZen AGA ScanDoubler 4000 HDMI
 
+## E06 · Integracja karty / Board integration
+
+**PL.** Cztery warstwy, MAX 10, SDRAM, bufory AGA, nadajnik TFP410, zabezpieczenie HDMI i złącze programowania. Właściciel sprawdził obie części złącza krawędziowego, śrubę śledzia i dostęp wtyku HDMI z szablonem M02 w swojej A4000D. Symulacja na modelu pamięci odtworzyła 414 720 aktywnych pikseli w każdym z dwóch testów PAL. Schemat przeszedł ERC. PCB jest w trakcie trasowania. Zamówienie prototypu wymaga domknięcia PCB, sprawdzenia czasów po rozmieszczeniu w Quartusie i zatwierdzenia pakietu produkcyjnego.
+
+**EN.** Four-layer MAX 10 card with SDRAM, AGA buffers, TFP410 transmitter, HDMI protection and JTAG. The owner fitted both edge-connector tongues, the bracket screw and HDMI plug clearance with the M02 template in an A4000D. The memory-model simulation checked 414,720 active pixels in each of two PAL tests. The schematic passed ERC. Board routing is in progress. Board closure, post-fit timing review and approved fabrication outputs are pending.
+
+[PCB E06](KiCad/RetroZen_A4000D_HDMI_E06.kicad_pcb) · [Schemat / Schematic](Elektronika/HDMI_TMDS.pdf) · [Projekt Quartus i instrukcja PL/EN / Project and build guide](FPGA/Quartus/card_e06) · [Raporty / Reports](Verification/E06)
+
+## E05 · Archiwum / Archive
+
 **Amiga 4000 Desktop Rev.B · ALFA 1.0 · E05**
 
 **Prototyp w opracowaniu / Prototype in development**
