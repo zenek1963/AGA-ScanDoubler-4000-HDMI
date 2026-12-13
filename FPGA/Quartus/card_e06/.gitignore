@@ -1,0 +1,8 @@
+db/
+incremental_db/
+output_files/
+previous-build.*/
+compile.log
+quartus-version.txt
+card_e06_reports.zip
+*.qws

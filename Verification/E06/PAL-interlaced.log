@@ -1,0 +1,5 @@
+PASS board simulation PAL lace=1: 414720 physical TFP410 pixels, complete frame, refresh active
+- sd4000/e06/sim/tb_card.sv:35: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 119ms; walltime 18.891 s; speed 6.333 ms/s
+- Verilator: cpu 18.726 s on 1 threads; alloced 73 MB
