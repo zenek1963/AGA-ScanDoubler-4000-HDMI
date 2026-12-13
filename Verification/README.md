@@ -1,12 +1,14 @@
-# Weryfikacja E03 / E03 verification
+# Weryfikacja E04 / E04 verification
 
 Odtworzenie kontroli wymaga KiCada 10 z bibliotekami standardowymi oraz Pythona z modułem pcbnew. Uruchom z tego katalogu:
 
 ```sh
-/usr/bin/python3 check_e03.py
+/usr/bin/python3 check_e04.py
 ```
 
-The check re-exports the live schematic netlist, refills zones for DRC and checks every TMDS trace against both end pads. It measures copper length within each pair, checks segment angles and samples ground coverage directly beneath each signal centreline at spacings of at most 0.1 mm. The target differential impedance of 100 Ω requires a confirmed stackup and electrical validation. Nominal trace width is 0.20 mm and coupled edge spacing is 0.22 mm. Pad fan-out spacing varies.
+Skrypt porównuje schemat i PCB ze sprawdzoną tabelą wszystkich 54 pinów U2. Sprawdza też siedem kondensatorów, lokalne przelotki zasilania i wypełnienia pól na L2/L3.
+
+The check compares all 54 memory pins against the reference table and checks the bypass paths to the local supply and ground planes. The check re-exports the live schematic netlist, refills zones for DRC and checks every TMDS trace against both end pads. It measures copper length within each pair, checks segment angles and samples ground coverage directly beneath each signal centreline at spacings of at most 0.1 mm. The target differential impedance of 100 Ω requires a confirmed stackup and electrical validation. Nominal trace width is 0.20 mm and coupled edge spacing is 0.22 mm. Pad fan-out spacing varies.
 
 Geometry checks cover the nets assigned in the current PCB. The ERC count describes the incomplete schematic. Mechanical measurements in M02 are nominal CAD results. Fit in an A4000D and performance on hardware remain to be tested.
 

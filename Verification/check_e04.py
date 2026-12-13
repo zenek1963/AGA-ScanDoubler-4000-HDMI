@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Check routed TMDS chains, the underlying L2 copper and the accepted A4000D datum."""
+import csv
 import json
 import math
 import subprocess
@@ -11,7 +12,7 @@ from xml.etree import ElementTree as ET
 import pcbnew as k
 
 root = Path(__file__).resolve().parents[1]
-file = root / 'KiCad' / 'RetroZen_A4000D_HDMI_E03.kicad_pcb'
+file = root / 'KiCad' / 'RetroZen_A4000D_HDMI_E04.kicad_pcb'
 board = k.LoadBoard(str(file))
 parts = {p.GetReference(): p for p in board.GetFootprints()}
 plane, = [z for z in board.Zones() if z.GetNetname() == '/GND' and z.GetLayer() == k.In1_Cu]
@@ -71,10 +72,44 @@ for channel, (up, jp, un, jn) in pairs.items():
     report[channel] = {key + '_mm': round(v, 6) for key, v in measurements.items()}
 
 ground = {(f.GetReference(), p.GetNumber()) for f in parts.values() for p in f.Pads() if p.GetNetname() == '/GND'}
-assert ground == sch['/GND'] and len(ground) == 31
+assert ground == sch['/GND'] and len(ground) == 45
+# Compare both the physical pads and the schematic endpoint to the reference pin table.
+with (root / 'Elektronika' / 'U2_pinout.csv').open() as pin_file:
+    pin_table = list(csv.DictReader(pin_file))
+assert {int(row['Pin']) for row in pin_table} == set(range(1, 55))
+memory = parts['U2']
+assert len(list(memory.Pads())) == 54 and memory.GetValue() == 'MT48LC4M16A2P-75:G'
+for row in pin_table:
+    pin, net = row['Pin'], row['E04_net']
+    pad = memory.FindPadByNumber(pin)
+    if not net:
+        assert pin in {'36', '40'} and pad.GetNetCode() == 0
+        assert any(('U2', pin) in nodes for name, nodes in sch.items() if name.startswith('unconnected-'))
+        continue
+    assert pad.GetNetname() == '/' + net and ('U2', pin) in sch['/' + net]
+    if net.startswith('SDR_'):
+        assert len(sch['/' + net]) == 1  # FPGA side is pending at this milestone.
+supply, = [z for z in board.Zones() if z.GetNetname() == '/V3V3' and z.GetLayer() == k.In2_Cu]
+caps = [parts['C' + str(i)] for i in range(1, 8)]
+for cap, supply_pin in zip(caps, (1, 3, 9, 14, 27, 43, 49)):
+    assert cap.GetValue() == '100nF'
+    pad_1, pad_2 = [cap.FindPadByNumber(n) for n in ('1', '2')]
+    assert pad_1.GetNetname() == '/V3V3' and pad_2.GetNetname() == '/GND'
+    assert (cap.GetReference(), '1') in sch['/V3V3'] and (cap.GetReference(), '2') in sch['/GND']
+    pin_pos = memory.FindPadByNumber(str(supply_pin)).GetPosition()
+    assert (pad_1.GetPosition() - pin_pos).EuclideanNorm() <= 3000000
+for pad in list(memory.Pads()) + [p for cap in caps for p in cap.Pads()]:
+    net = pad.GetNetname()
+    if net not in ('/V3V3', '/GND'):
+        continue
+    layer, copper = (k.In2_Cu, supply) if net == '/V3V3' else (k.In1_Cu, plane)
+    vias = [v for v in board.GetTracks() if isinstance(v, k.PCB_VIA) and v.GetNetname() == net]
+    assert any((v.GetPosition() - pad.GetPosition()).EuclideanNorm() < 2000000
+               and copper.HitTestFilledArea(layer, v.GetPosition()) for v in vias)
 edge = [d for d in board.GetDrawings() if d.GetLayer() == k.Edge_Cuts
         and d.GetStart().y == d.GetEnd().y == 141400000 and max(d.GetStart().x,d.GetEnd().x)>180000000]
 assert len(edge) == 1 and abs(edge[0].GetStart().x-edge[0].GetEnd().x) == 32000000
 print(json.dumps({'TMDS_copper_lengths': report, 'TMDS_signal_vias': 0, 'ground_pads': len(ground),
+                  'U2_pins_verified': 54, 'U2_bypass_capacitors': 7, 'SDRAM_signals_waiting_for_FPGA': 38,
                   'J1_to_main_edge_mm': 32.0, 'DRC_violations': 0,'assigned_pads_unconnected': 0},
                  indent=2))

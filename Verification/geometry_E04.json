@@ -1,0 +1,28 @@
+{
+  "TMDS_copper_lengths": {
+    "D2": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "D1": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "D0": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    },
+    "CLK": {
+      "P_mm": 17.379457,
+      "N_mm": 17.379457
+    }
+  },
+  "TMDS_signal_vias": 0,
+  "ground_pads": 45,
+  "U2_pins_verified": 54,
+  "U2_bypass_capacitors": 7,
+  "SDRAM_signals_waiting_for_FPGA": 38,
+  "J1_to_main_edge_mm": 32.0,
+  "DRC_violations": 0,
+  "assigned_pads_unconnected": 0
+}
