@@ -1,5 +1,9 @@
 # RetroZen AGA ScanDoubler 4000 HDMI · ALFA 1.0
 
+**Przymiarka w A4000D, 13.12.2026.** Właściciel potwierdził na swoim egzemplarzu osadzenie obu języków slotu Video, położenie śruby śledzia i dostęp wtyku HDMI. Wymiar od prawej krawędzi J1 do głównej krawędzi PCB przy śledziu wynosi 32 mm.
+
+**A4000D fit check, 2026-12-13.** The owner confirmed that both video-slot tongues seat correctly, the bracket screw aligns and the HDMI plug is accessible on his machine. The distance from the right edge of J1 to the main bracket-side PCB edge is 32 mm.
+
 **M02 · przymiarka mechaniczna / mechanical fit sample**  
 Amiga 4000 Desktop Rev.B | Video 36 + 54 | HDMI Type A | MAX 10
 

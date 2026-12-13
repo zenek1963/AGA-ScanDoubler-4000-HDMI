@@ -10,7 +10,7 @@ Skrypt porównuje schemat i PCB ze sprawdzoną tabelą wszystkich 54 pinów U2. 
 
 The check compares all 54 memory pins against the reference table and checks the bypass paths to the local supply and ground planes. The check re-exports the live schematic netlist, refills zones for DRC and checks every TMDS trace against both end pads. It measures copper length within each pair, checks segment angles and samples ground coverage directly beneath each signal centreline at spacings of at most 0.1 mm. The target differential impedance of 100 Ω requires a confirmed stackup and electrical validation. Nominal trace width is 0.20 mm and coupled edge spacing is 0.22 mm. Pad fan-out spacing varies.
 
-Geometry checks cover the nets assigned in the current PCB. The ERC count describes the incomplete schematic. Mechanical measurements in M02 are nominal CAD results. Fit in an A4000D and performance on hardware remain to be tested.
+Geometry checks cover the nets assigned in the current PCB. The ERC count describes the incomplete schematic. Mechanical measurements in M02 are nominal CAD results. The owner confirmed the M02 fit in his A4000D, including both slot tongues, the bracket screw and HDMI plug access. Electrical performance on hardware remains to be tested.
 
 Źródła / References:
 
