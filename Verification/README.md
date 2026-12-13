@@ -1,0 +1,17 @@
+# Weryfikacja E03 / E03 verification
+
+Odtworzenie kontroli wymaga KiCada 10 z bibliotekami standardowymi oraz Pythona z modułem pcbnew. Uruchom z tego katalogu:
+
+```sh
+/usr/bin/python3 check_e03.py
+```
+
+The check re-exports the live schematic netlist, refills zones for DRC and checks every TMDS trace against both end pads. It measures copper length within each pair, checks segment angles and samples ground coverage directly beneath each signal centreline at spacings of at most 0.1 mm. The target differential impedance of 100 Ω requires a confirmed stackup and electrical validation. Nominal trace width is 0.20 mm and coupled edge spacing is 0.22 mm. Pad fan-out spacing varies.
+
+Geometry checks cover the nets assigned in the current PCB. The ERC count describes the incomplete schematic. Mechanical measurements in M02 are nominal CAD results. Fit in an A4000D and performance on hardware remain to be tested.
+
+Źródła / References:
+
+- TI TFP410, pin functions and interface description. https://www.ti.com/lit/ds/symlink/tfp410.pdf
+- Commodore A4000 Hardware Developer Notes rev. 1.11, printed pages 103–104. https://amiga.net.au/files/Tech_Amiga/Commodore_A4000-A3000_Hardware_Developer_Notes_v1.11_ocr.pdf#page=116
+- ISSI IS42S16400N SDR SDRAM. https://www.issi.com/WW/pdf/42-45S16400N.pdf

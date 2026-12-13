@@ -1,0 +1,10 @@
+{
+  "status": "Incomplete schematic",
+  "design": "HDMI TMDS and digital ground only",
+  "counts": {
+    "pin_not_connected": 124,
+    "pin_not_driven": 40,
+    "power_pin_not_driven": 4
+  },
+  "total": 168
+}

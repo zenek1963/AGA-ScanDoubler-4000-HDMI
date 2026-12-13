@@ -1,0 +1,7 @@
+(fp_lib_table (version 7)
+  (lib (name "RetroZen_Video")(type "KiCad")(uri "${KIPRJMOD}/../KiCad/RetroZen_Video.pretty")(options "")(descr "A4000D Video 36/54"))
+  (lib (name "Connector_Video")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Connector_Video.pretty")(options "")(descr ""))
+  (lib (name "MountingHole")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/MountingHole.pretty")(options "")(descr ""))
+  (lib (name "Package_SO")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Package_SO.pretty")(options "")(descr ""))
+  (lib (name "Package_QFP")(type "KiCad")(uri "${KICAD10_FOOTPRINT_DIR}/Package_QFP.pretty")(options "")(descr ""))
+)
