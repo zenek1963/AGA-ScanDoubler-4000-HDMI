@@ -2765,7 +2765,7 @@
 			(uuid "4a30ccc9-a4c1-482a-a8c2-0cb62ed50ed0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/Texas_TQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm_Mask5x5mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/HTQFP-64-1EP_10x10mm_P0.5mm_EP8x8mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3929,6 +3929,11 @@
 			(uuid "3a608e12-0149-4584-86a9-653f5e3c8057")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../Mechanika/Sledz_M02_H1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 0))
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")

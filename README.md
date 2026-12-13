@@ -30,6 +30,16 @@ The four TMDS pairs run on the top layer above the L2 ground plane. All eight si
 
 **For testers.** Print the template at actual size on landscape A4. Measure its 100 mm and 50 mm reference bars. With the Amiga disconnected from power, check both tongues, the 32.00 mm distance from the J1 tongue to the main bracket-side PCB edge, the bracket screw position and cable fit. [Fit template](Dokumentacja/RetroZen_A4000D_HDMI_M02_1do1.pdf) · [STEP assembly](Mechanika/RetroZen_A4000D_HDMI_M02.step)
 
+## Widoki 3D / 3D views
+
+| Góra · strona elementów / Top · component side | Dół · strona lutowania / Bottom · solder side |
+|:---:|:---:|
+| [![Góra PCB, śledź po prawej / Top, bracket on the right](Dokumentacja/3D/RetroZen_A4000D_HDMI_E04_top.png)](Dokumentacja/3D/RetroZen_A4000D_HDMI_E04_top.png) | [![Spód PCB, śledź po lewej / Bottom, bracket on the left](Dokumentacja/3D/RetroZen_A4000D_HDMI_E04_bottom.png)](Dokumentacja/3D/RetroZen_A4000D_HDMI_E04_bottom.png) |
+
+**PL.** Oba widoki pochodzą z PCB E04. Na górze widać U2 z C1–C7, nadajnik U3 i gniazdo HDMI J3 w oknie śledzia M02. Od spodu widać obie łapki mocujące i styki slotu Video. W tej rewizji U1 (MAX 10) ma dopiero zarezerwowane miejsce. Wydanie gotowej płytki ma zawierać oba PNG wygenerowane z zatwierdzonego PCB. [Odtworzenie widoków](Dokumentacja/3D/README.md)
+
+**EN.** Both views come from the E04 PCB. The top shows U2 with C1–C7, transmitter U3 and HDMI connector J3 in the M02 bracket opening. The underside shows both mounting tabs and the video-slot fingers. E04 reserves space for the MAX 10 (U1). The finished board release will include both PNGs rendered from the approved PCB. [Reproducing the views](Dokumentacja/3D/README.md)
+
 ## Pliki / Files
 
 - [KiCad PCB E04](KiCad/RetroZen_A4000D_HDMI_E04.kicad_pcb) · [Schemat TMDS i SDRAM / TMDS and SDRAM schematic](Elektronika/HDMI_TMDS.kicad_sch) · [PDF](Elektronika/HDMI_TMDS.pdf)
