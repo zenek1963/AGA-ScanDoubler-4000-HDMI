@@ -1,0 +1,3 @@
+NPTH 2
+PTH 539
+PASS: 11 Gerbers, job, separate PTH/NPTH drills, single closed board outline, drill coordinates and diameters, ZIP CRC.

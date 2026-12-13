@@ -1,0 +1,104 @@
+{
+  "footprints_including_mechanical": 99,
+  "thickness_mm": 1.6,
+  "layers": 4,
+  "via_diameter_drill_mm_counts": {
+    "0.50/0.30": 139,
+    "0.52/0.30": 3,
+    "0.60/0.30": 345,
+    "0.65/0.30": 6,
+    "0.80/0.30": 32
+  },
+  "track_segments": {
+    "F.Cu": 1663,
+    "B.Cu": 1249,
+    "In2.Cu": 500
+  },
+  "TMDS": {
+    "D2": {
+      "P": {
+        "main_F_mm": 17.3463,
+        "ESD_B_tap_mm_excluding_barrel": 2.1375
+      },
+      "N": {
+        "main_F_mm": 17.1392,
+        "ESD_B_tap_mm_excluding_barrel": 1.5875
+      },
+      "main_length_difference_mm": 0.2071
+    },
+    "D1": {
+      "P": {
+        "main_F_mm": 17.3463,
+        "ESD_B_tap_mm_excluding_barrel": 2.1375
+      },
+      "N": {
+        "main_F_mm": 17.2428,
+        "ESD_B_tap_mm_excluding_barrel": 1.5875
+      },
+      "main_length_difference_mm": 0.1035
+    },
+    "D0": {
+      "P": {
+        "main_F_mm": 17.3463,
+        "ESD_B_tap_mm_excluding_barrel": 2.1375
+      },
+      "N": {
+        "main_F_mm": 17.1392,
+        "ESD_B_tap_mm_excluding_barrel": 1.5875
+      },
+      "main_length_difference_mm": 0.2071
+    },
+    "CLK": {
+      "P": {
+        "main_F_mm": 17.3463,
+        "ESD_B_tap_mm_excluding_barrel": 2.1375
+      },
+      "N": {
+        "main_F_mm": 17.1392,
+        "ESD_B_tap_mm_excluding_barrel": 1.5875
+      },
+      "main_length_difference_mm": 0.2071
+    }
+  },
+  "SDRAM_trace_copper_mm_without_barrels": {
+    "/SDR_A0": 44.538,
+    "/SDR_A1": 41.729,
+    "/SDR_A10": 51.664,
+    "/SDR_A11": 40.016,
+    "/SDR_A2": 37.785,
+    "/SDR_A3": 36.437,
+    "/SDR_A4": 22.519,
+    "/SDR_A5": 25.377,
+    "/SDR_A6": 27.218,
+    "/SDR_A7": 25.643,
+    "/SDR_A8": 30.786,
+    "/SDR_A9": 37.965,
+    "/SDR_BA0": 51.841,
+    "/SDR_BA1": 34.359,
+    "/SDR_CAS_N": 32.405,
+    "/SDR_CKE": 43.617,
+    "/SDR_CLK": 17.956,
+    "/SDR_CLK_SRC": 8.915,
+    "/SDR_CS_N": 48.433,
+    "/SDR_DQ0": 33.205,
+    "/SDR_DQ1": 31.23,
+    "/SDR_DQ10": 18.809,
+    "/SDR_DQ11": 18.437,
+    "/SDR_DQ12": 18.444,
+    "/SDR_DQ13": 28.136,
+    "/SDR_DQ14": 18.924,
+    "/SDR_DQ15": 18.561,
+    "/SDR_DQ2": 38.749,
+    "/SDR_DQ3": 30.889,
+    "/SDR_DQ4": 31.595,
+    "/SDR_DQ5": 31.423,
+    "/SDR_DQ6": 31.014,
+    "/SDR_DQ7": 31.291,
+    "/SDR_DQ8": 19.128,
+    "/SDR_DQ9": 19.099,
+    "/SDR_DQMH": 19.306,
+    "/SDR_DQML": 30.618,
+    "/SDR_RAS_N": 38.396,
+    "/SDR_WE_N": 33.342
+  }
+}

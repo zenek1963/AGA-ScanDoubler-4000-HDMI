@@ -1,5 +1,11 @@
 # A4000D HDMI · Gerber i wiercenia / Gerber and drill files
 
+## E06
+
+[Gerbery, wiercenia, BOM i pozycje SMD / Gerbers, drills, BOM and SMD placement](E06)
+
+## E05
+
 **E05 jest do przeglądu. Zamówienie prototypu wymaga dokończenia toru wideo, zasilania HDMI i JTAG.**
 
 **E05 is for layout review. Prototype fabrication requires completing the video path, HDMI power and JTAG.**

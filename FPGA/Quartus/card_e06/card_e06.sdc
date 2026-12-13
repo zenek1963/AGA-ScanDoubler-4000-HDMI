@@ -3,8 +3,28 @@ create_clock -name OSC27 -period 37.037 [get_ports clk_27m]
 create_clock -name C28D -period 35.20 [get_ports aga_c28d]
 derive_pll_clocks
 # clk[0] drives the logic. clk[1] drives the SDRAM clock output.
-set sys_pll [get_pins -hierarchical {*|impl|*|clk[0]}]
-set ram_pll [get_pins -hierarchical {*|impl|*|clk[1]}]
+# derive_pll_clocks names each generated clock after its post-fit PLL pin.
+# Resolve that actual hierarchical name. Fail visibly if the implementation differs.
+proc card_pll_pin {index} {
+    set pattern [format {\|clk\[%d\]$} $index]
+    set matches {}
+    foreach_in_collection clk [get_clocks *] {
+        set name [get_clock_info -name $clk]
+        if {[regexp -nocase {pll} $name] && [regexp $pattern $name]} {
+            lappend matches $name
+        }
+    }
+    if {[llength $matches] != 1} {
+        error "E06: expected one derived PLL clock for output $index. Inspect Report Clocks."
+    }
+    set pins [get_pins [lindex $matches 0]]
+    if {[get_collection_size $pins] != 1} {
+        error "E06: cannot resolve physical source pin for PLL output $index."
+    }
+    return $pins
+}
+set sys_pll [card_pll_pin 0]
+set ram_pll [card_pll_pin 1]
 create_generated_clock -name SDRAM_FWD -source $ram_pll -divide_by 1 [get_ports sdram_clk]
 # TX clock rises on phase 1, falls on phase 3. Both transitions use a rising system edge.
 create_generated_clock -name TX_FWD -source $sys_pll -edges {3 7 11} [get_ports tx_clk]

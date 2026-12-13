@@ -1,5 +1,13 @@
 # PCB 3D · ALFA 1.0
 
+## E06
+
+[Widok góry / Top](RetroZen_A4000D_HDMI_E06_top.png) · [Widok dołu / Bottom](RetroZen_A4000D_HDMI_E06_bottom.png)
+
+PL. Widoki pochodzą z wytrasowanej E06. Y1 pokazano nominalną obwiednią korpusu Abracon ASE 3,2 × 2,5 × 1,2 mm. Dopasowanie M02 w obudowie A4000D potwierdził właściciel.
+
+EN. Both native renders use the routed E06 board. Y1 uses the nominal 3.2 × 2.5 × 1.2 mm Abracon ASE body envelope. The owner confirmed the M02 fit in the A4000D.
+
 **PL.** Na widoku góry śledź jest po prawej, na widoku spodu po lewej. Oba ujęcia pokazują styki Video u dołu. Aby zobaczyć złożenie w KiCadzie, otwórz plik PCB i naciśnij `Alt+3`. Model śledzia ma początek w osi H1 i jest przypisany do tego otworu. Otwór H2 pokrywa się z drugą łapką.
 
 **EN.** The bracket is on the right in the top view and on the left in the bottom view. Both show the video-slot fingers along the lower edge. Open the PCB in KiCad and press `Alt+3` to inspect the assembly. The bracket model is attached to H1, with its second tab aligned to H2.

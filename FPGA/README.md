@@ -1,5 +1,9 @@
 # Bufor pól PAL / PAL field buffers
 
+## Quartus · E06
+
+[Pełna karta z instrukcją kompilacji / Full board design and build instructions](Quartus/card_e06)
+
 ## Quartus · E05
 
 **PL.** Gotowe projekty do analizy obu bloków RTL, komendy symulacji i status wsadu dla MAX 10. [Instrukcja PL / EN](Quartus/README.md)
