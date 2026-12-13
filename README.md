@@ -4,6 +4,8 @@
 
 **Prototyp w opracowaniu / Prototype in development**
 
+[Gerbery i wiercenia E05 do podglądu / E05 Gerber and drill files for review](Fabrication)
+
 ## Polski
 
 Samodzielna karta do slotu Video 36 + 54 na płycie córce A4000D. Obraz AGA ma trafić przez MAX 10 i nadajnik TFP410 do gniazda HDMI typu A na tylnym śledziu. Dla Workbencha w HiRes Interlace projekt przewiduje pamięć SDRAM 8 MiB i składanie obrazu z dwóch pól. HDMI w tej wersji służy do przesyłania obrazu.
