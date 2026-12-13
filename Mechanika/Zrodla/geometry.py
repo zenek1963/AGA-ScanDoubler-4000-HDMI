@@ -1,0 +1,32 @@
+"""Mechaniczne bazy M02. Wszystkie wartości w mm."""
+from pathlib import Path
+import json
+base=Path(__file__).resolve().parent
+out=base.parents[1]
+mech=out/'Mechanika'
+# d grows away from rear panel towards front; h from tip of video fingers to ear.
+j1_right_d = 33.72
+j1_to_rear = 32.00
+main_rear_d = round(j1_right_d - j1_to_rear, 2)
+outline=[(main_rear_d,8.6),(j1_right_d,8.6),(j1_right_d,1.3),(35.02,0),(80.60,0),(81.90,1.3),(81.90,8.6),
+         (87.06,8.6),(87.06,1.3),(88.36,0),(156.80,0),(158.10,1.3),(158.10,8.6),
+         (162.22,8.6),(162.22,110),(main_rear_d,110),(main_rear_d,66.22),(1.1,65.6),(1.1,46.4),(main_rear_d,45.78)]
+holes=[(8.7,16.07),(8.7,103.17)]
+fingers=[(36.22,18),(89.56,27)]
+# d,h, envelope in d,h,z; reserves for placement, not manufacturer's accurate chip model.
+parts={'U1':(94,57,20,20,2.0),'U2':(128,58,10.16,22.2,1.2),'U3':(32,56,10,10,1.2)}
+reserves={'U1':(26,26),'U2':(16,26),'U3':(15,15)}
+panel=[(-18.63,0.0),(-18.63,9.6),(-17.63,10.6),(-12.2,10.6),(-8.8,14),(101.37,14),
+       (101.37,-4.4),(-8.8,-4.4),(-12.2,-1),(-17.63,-1)]
+window=(56,3.05,16.6,7.6)
+upper_ear=101.37
+thick=0.8
+if __name__=='__main__':
+ spec={'units':'mm','axes':'d towards front, h from tips towards chassis ear, z up from component surface; CAD X=-d,Y=h,Z=z',
+       'j1_to_main_rear_mm':j1_to_rear,'main_rear_d':main_rear_d,'j1_right_d':j1_right_d,'board_outline_d_h':outline,'board_thickness':1.6,'holes_d_h':holes,'board_hole_diameter':3.5,
+       'video_first_contact_d_and_pairs':fingers,'pitch':2.54,'face_outline_h_z':panel,'panel_outer_d':0,
+       'panel_thickness':thick,'panel_max_width':18.4,'window_center_h_z_and_size_h_z':window,'window_radius':0.55,
+       'hdmi_shell_front_d':0.1,'hdmi_shell_z_range':[0,6.1],'hdmi_local_edge_d':1.1,
+       'bracket_tab_drill':3.4,'provisional_retention_ear':'physical fit required; see STEP / PDF',
+       'u1_u2_u3_center_d_h_and_envelopes':parts,'placement_reserves_d_h':reserves}
+ (mech/'Bazy_M02.json').write_text(json.dumps(spec,indent=2,ensure_ascii=False)+'\n')

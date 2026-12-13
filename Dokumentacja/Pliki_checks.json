@@ -1,0 +1,30 @@
+{
+  "pdf_A4_landscape_pages": 3,
+  "pdf_reference_measured_mm": [
+    [
+      50,
+      100
+    ],
+    [
+      100
+    ],
+    []
+  ],
+  "step_valid_solid_count": 96,
+  "stl": {
+    "PCB_szablon_M02.stl": {
+      "triangles": 2116,
+      "closed_mesh": true
+    },
+    "Sledz_przymiarka_M02.stl": {
+      "triangles": 1300,
+      "closed_mesh": true
+    }
+  },
+  "dxf_units": "mm",
+  "dxf_outline_matches_pcb": true,
+  "pcb_max_dimensions_mm": [
+    161.12,
+    110
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "J1": {
+    "pads": 36,
+    "pairs": 18,
+    "pitch_mm": 2.54,
+    "front": "even",
+    "back": "odd"
+  },
+  "J2": {
+    "pads": 54,
+    "pairs": 27,
+    "pitch_mm": 2.54,
+    "front": "even",
+    "back": "odd"
+  },
+  "kicad": "10.0.8",
+  "outline_closed_matches_cad": true,
+  "hole_pitch_mm": 87.1,
+  "hdmi_shield_centres_d_h": [
+    [
+      3.7,
+      48.15
+    ],
+    [
+      3.7,
+      63.85
+    ],
+    [
+      8.6,
+      48.75
+    ],
+    [
+      8.6,
+      63.25
+    ]
+  ],
+  "sdram_pads": 54,
+  "layer_count": 4,
+  "thickness_mm": 1.6
+}

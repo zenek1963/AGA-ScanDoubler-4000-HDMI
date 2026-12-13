@@ -1,0 +1,91 @@
+{
+  "j1_to_main_pcb_edge_mm": 32.0,
+  "previous_mm": 31.22,
+  "delta_mm": 0.78,
+  "kicad_native_dimension_mm": 32.0,
+  "existing_pad_and_mount_positions_match_M01": true,
+  "schematic_matches_pcb_tmds": {
+    "D2_P": [
+      [
+        "J3",
+        "1"
+      ],
+      [
+        "U3",
+        "31"
+      ]
+    ],
+    "D2_N": [
+      [
+        "J3",
+        "3"
+      ],
+      [
+        "U3",
+        "30"
+      ]
+    ],
+    "D1_P": [
+      [
+        "J3",
+        "4"
+      ],
+      [
+        "U3",
+        "28"
+      ]
+    ],
+    "D1_N": [
+      [
+        "J3",
+        "6"
+      ],
+      [
+        "U3",
+        "27"
+      ]
+    ],
+    "D0_P": [
+      [
+        "J3",
+        "7"
+      ],
+      [
+        "U3",
+        "25"
+      ]
+    ],
+    "D0_N": [
+      [
+        "J3",
+        "9"
+      ],
+      [
+        "U3",
+        "24"
+      ]
+    ],
+    "CLK_P": [
+      [
+        "J3",
+        "10"
+      ],
+      [
+        "U3",
+        "22"
+      ]
+    ],
+    "CLK_N": [
+      [
+        "J3",
+        "12"
+      ],
+      [
+        "U3",
+        "21"
+      ]
+    ]
+  },
+  "step_verified_shoulder_mm": 32.0,
+  "pdf_measured_dimension_line_mm": 32
+}

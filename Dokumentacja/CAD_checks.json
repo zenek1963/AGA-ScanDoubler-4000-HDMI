@@ -1,0 +1,13 @@
+{
+  "pcb_bracket_overlap_mm3": 0,
+  "hdmi_bracket_overlap_mm3": 0,
+  "shell_board_overlap_mm3": 0,
+  "axial_nose_panel_clearance_mm": 0.3,
+  "main_edge_to_inner_panel_mm": 0.92,
+  "aperture_to_shell_clearance_per_side_h_mm": 0.8000000000000007,
+  "aperture_to_shell_clearance_per_side_z_mm": 0.75,
+  "bracket_single_solid": true,
+  "pcb_single_solid": true,
+  "pcb_valid": true,
+  "bracket_valid": true
+}
